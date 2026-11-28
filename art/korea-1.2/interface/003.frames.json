@@ -1,0 +1,47 @@
+{
+ "note": "Extracted metadata, not an original file: the frame table of this sheet as read from the pak.",
+ "pak": "sprites/korea-1.2/interface.pak",
+ "pak_sha256": "d905cf1dccd3152170fdec0ce7a977f31dec56ecbbb48500cfbe4accff38f5a2",
+ "sheet": 3,
+ "sheets_in_pak": 17,
+ "block_offset": 567886,
+ "block_length": 216426,
+ "bitmap_offset": 568042,
+ "bitmap_length": 216270,
+ "bitmap_sha256": "f0c3a35e044f5e18e38a02fd5206038bb6d6acdecf16eb4dd98402a2b63bd4c5",
+ "bitmap_format": "Windows BMP, 395x182, 24 bpp",
+ "frames": [
+  {
+   "x": 0,
+   "y": 1,
+   "width": 394,
+   "height": 40,
+   "pivot_x": 0,
+   "pivot_y": 0
+  },
+  {
+   "x": 0,
+   "y": 44,
+   "width": 394,
+   "height": 84,
+   "pivot_x": 0,
+   "pivot_y": 0
+  },
+  {
+   "x": 0,
+   "y": 131,
+   "width": 394,
+   "height": 39,
+   "pivot_x": 0,
+   "pivot_y": 0
+  },
+  {
+   "x": 12,
+   "y": 171,
+   "width": 11,
+   "height": 11,
+   "pivot_x": -5,
+   "pivot_y": -5
+  }
+ ]
+}

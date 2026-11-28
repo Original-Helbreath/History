@@ -9,6 +9,11 @@ Conflicting dates are shown side by side, not resolved.
 | 1999-07-22 | Oldest map file date in the 2.03 server source (`aresden_my.amd`) | entry date in `archives/sources/server-2.03/2.03_hbSource_Source.zip` | verified (file date) |
 | 1999-08 | Beta test starts (Siementech, Seoul) | Game Chosun article, 2000-05-13 | verified |
 | 1999-08-01 / 1999-09-04 / 1999-11 | Conflicting "release" dates | Wikipedia mirror; GameFAQs; Ruliweb | verified (the conflict) |
+| 1999-10-09 | Korean player manual Ver 0.96 (`헬브레스매뉴얼.doc`) saved | installer entry, `documents/shipped/korea-1.2/` | verified (file date) |
+| 1999-10-29 | Patch 1.0 (from 0.96): multi-server game servers, Bleeding Isle, Trolls and Ogres, stat cap 100 to 200, level cap 60 removed | `ReadMe.txt` "Helbreath 1.0 patch release note 1999.10.29", `documents/shipped/korea-1.2/` (English in `documents/translations/korea-1.2/`) | verified (file content) |
+| 1999-12-21 | Korean player manual v1.2 (`헬브레스 매뉴얼 v1.2.htm`) saved | installer entry, `documents/shipped/korea-1.2/` | verified (file date) |
+| 1999-12-24 | Korean 1.2 client built (`Helbreath.exe`, title "Helbreath V1.2") | PE link timestamp 09:21:36 UTC; installer entry 18:21:36 (KST) | verified (PE header, file date) |
+| 2000-02 | The 1.2 client ships on the Korean magazine cover CD 넷파워 Net Power, February 2000 (Jeu Media) | archive.org net-power-2000-02-vol1; `archives/` NetCD1.iso | verified |
 | 2000-05-13 | English version shown at E3, Los Angeles | gamechosun.co.kr/webzine/article/view.php?no=915 | verified |
 | 2001-05-07 / 05-08 | Player manual (`Readme.htm`) written and saved | document properties, `documents/manuals/2.02/Readme.htm` | verified (file property) |
 | 2001-05-08 | "Helbreath Beta" client built (HelGame.exe); shipped on the 2001 USA retail disc "Helbreath - The Crusade (USA)" | PE link timestamp; installer title; redump 65970 | verified (PE header, installer title) |

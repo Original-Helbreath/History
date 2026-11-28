@@ -1,0 +1,87 @@
+{
+ "note": "Extracted metadata, not an original file: the frame table of this sheet as read from the pak.",
+ "pak": "sprites/korea-1.2/item-pack.pak",
+ "pak_sha256": "f46f52e84bbcdc544e29eb6640ec42343099204f9c6326c42cc28dccfb84036a",
+ "sheet": 2,
+ "sheets_in_pak": 17,
+ "block_offset": 92828,
+ "block_length": 56676,
+ "bitmap_offset": 93044,
+ "bitmap_length": 56460,
+ "bitmap_sha256": "2564a92e299d269621b824ee6cc7fa795c25292f4f63d40eb224ee593d741250",
+ "bitmap_format": "Windows BMP, 318x59, 24 bpp",
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "width": 31,
+   "height": 28,
+   "pivot_x": -16,
+   "pivot_y": -14
+  },
+  {
+   "x": 31,
+   "y": 0,
+   "width": 35,
+   "height": 31,
+   "pivot_x": -18,
+   "pivot_y": -16
+  },
+  {
+   "x": 66,
+   "y": 0,
+   "width": 37,
+   "height": 31,
+   "pivot_x": -19,
+   "pivot_y": -16
+  },
+  {
+   "x": 103,
+   "y": 0,
+   "width": 33,
+   "height": 37,
+   "pivot_x": -17,
+   "pivot_y": -19
+  },
+  {
+   "x": 136,
+   "y": 0,
+   "width": 32,
+   "height": 40,
+   "pivot_x": -13,
+   "pivot_y": -22
+  },
+  {
+   "x": 168,
+   "y": 0,
+   "width": 35,
+   "height": 38,
+   "pivot_x": -17,
+   "pivot_y": -21
+  },
+  {
+   "x": 203,
+   "y": 0,
+   "width": 37,
+   "height": 49,
+   "pivot_x": -15,
+   "pivot_y": -28
+  },
+  {
+   "x": 240,
+   "y": 0,
+   "width": 37,
+   "height": 41,
+   "pivot_x": -16,
+   "pivot_y": -23
+  },
+  {
+   "x": 277,
+   "y": 0,
+   "width": 41,
+   "height": 59,
+   "pivot_x": -18,
+   "pivot_y": -31
+  }
+ ]
+}

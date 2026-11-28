@@ -4,8 +4,8 @@
   {
    "path": "domains.md",
    "stored": "git",
-   "size": 1352,
-   "sha256": "f5926b6b9e3e6ee491f2e80e97b3fde65938765c2e31642288ce031dbcd23f92",
+   "size": 1464,
+   "sha256": "8c2f8d8ec9501a1a2f01bc28d66a64e449ab1b6224f759154f195772ebaeb7f7",
    "what": "Written by this project from its research notes",
    "version": {
     "value": "all",
@@ -27,7 +27,7 @@
      "source": "this project (Original-Helbreath), compiled from 2.20-Documentation research/",
      "url": "https://github.com/Original-Helbreath/2.20-Documentation",
      "downloaded": "not downloaded",
-     "documented": "2026-10-27",
+     "documented": "2026-11-27",
      "documented_kind": "written",
      "extracted_from": null
     }
@@ -36,8 +36,8 @@
   {
    "path": "timeline.md",
    "stored": "git",
-   "size": 5678,
-   "sha256": "1438075e8d62f54e2eb46197ded8f6807fd89f8f37ebc623c72b6861b10884da",
+   "size": 6670,
+   "sha256": "e310dc42b9d1e7ebfd214021d1e3baad2033e095d0f8a536110c41e40c82516c",
    "what": "Written by this project from its research notes",
    "version": {
     "value": "all",
@@ -59,7 +59,103 @@
      "source": "this project (Original-Helbreath), compiled from 2.20-Documentation research/",
      "url": "https://github.com/Original-Helbreath/2.20-Documentation",
      "downloaded": "not downloaded",
-     "documented": "2026-10-28",
+     "documented": "2026-11-27",
+     "documented_kind": "written",
+     "extracted_from": null
+    }
+   ]
+  },
+  {
+   "path": "translations/korea-1.2/manual-v0.96.md",
+   "stored": "git",
+   "size": 45302,
+   "sha256": "ad6037d565b75ecf2af302abc54432b43d056a8ee85af37367f2d6db8a054c54",
+   "what": "English translation made by this project, not an original: shipped/korea-1.2/헬브레스매뉴얼.doc (Ver 0.96 manual)",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+   },
+   "era": {
+    "value": "pre-Crusade (1999)",
+    "confidence": "inferred",
+    "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+   },
+   "origins": [
+    {
+     "source": "this project (Original-Helbreath): translated from the Korean original in documents/shipped/korea-1.2/ and reviewed against it",
+     "url": "not downloaded",
+     "downloaded": "not downloaded",
+     "documented": "2026-11-27",
+     "documented_kind": "written",
+     "extracted_from": null
+    }
+   ]
+  },
+  {
+   "path": "translations/korea-1.2/manual-v1.2.md",
+   "stored": "git",
+   "size": 20369,
+   "sha256": "118ce270dfd68743ee3298f2cf7598318962a65f5038f250281c7b3c7d98e9f6",
+   "what": "English translation made by this project, not an original: shipped/korea-1.2/헬브레스 매뉴얼 v1.2.htm",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+   },
+   "era": {
+    "value": "pre-Crusade (1999)",
+    "confidence": "inferred",
+    "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+   },
+   "origins": [
+    {
+     "source": "this project (Original-Helbreath): translated from the Korean original in documents/shipped/korea-1.2/ and reviewed against it",
+     "url": "not downloaded",
+     "downloaded": "not downloaded",
+     "documented": "2026-11-27",
+     "documented_kind": "written",
+     "extracted_from": null
+    }
+   ]
+  },
+  {
+   "path": "translations/korea-1.2/readme-1.0-patch.md",
+   "stored": "git",
+   "size": 2817,
+   "sha256": "72d5d846168abe5a5a9ba952dfd5b42998998a5d6675655123c59ad8a0f3d34c",
+   "what": "English translation made by this project, not an original: shipped/korea-1.2/ReadMe.txt (1.0 patch release note, 1999-10-29)",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+   },
+   "era": {
+    "value": "pre-Crusade (1999)",
+    "confidence": "inferred",
+    "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+   },
+   "origins": [
+    {
+     "source": "this project (Original-Helbreath): translated from the Korean original in documents/shipped/korea-1.2/ and reviewed against it",
+     "url": "not downloaded",
+     "downloaded": "not downloaded",
+     "documented": "2026-11-27",
      "documented_kind": "written",
      "extracted_from": null
     }
@@ -68,8 +164,8 @@
   {
    "path": "version-history.md",
    "stored": "git",
-   "size": 3782,
-   "sha256": "b4c1b46b829edb0eaa8735a0db0431ff6ac9174edc756176638cbd4c03b65813",
+   "size": 4458,
+   "sha256": "994d00e5839d0b3b39b0422d32a98f69fc6da47c64111c5113b3a118bb9ce1d5",
    "what": "Written by this project from its research notes",
    "version": {
     "value": "all",
@@ -91,7 +187,7 @@
      "source": "this project (Original-Helbreath), compiled from 2.20-Documentation research/",
      "url": "https://github.com/Original-Helbreath/2.20-Documentation",
      "downloaded": "not downloaded",
-     "documented": "2026-10-28",
+     "documented": "2026-11-27",
      "documented_kind": "written",
      "extracted_from": null
     }

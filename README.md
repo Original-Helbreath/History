@@ -15,12 +15,12 @@ as 戰場 (Gamania, 2002). This repo is not a code project: nothing here is buil
 
 Files are grouped **by type**, then by **version** (`sprites/2.02/`, `sprites/3.0/`, `executables/3.81/`, ...). The original
 install paths are kept in each file's manifest record (its extraction chain). A file is stored **once** per SHA-256, in the
-version where it first appears; the record lists every other version it was found in (`also_in`). A version folder therefore
+first version this archive held it from; the record lists every other version it was found in (`also_in`). A version folder therefore
 shows what that version added or changed. To get a playable folder tree instead, use the as-found client archives in the release.
 
 | Folder | What |
 |---|---|
-| [`documents/`](documents/) | Start here: `timeline.md`, `version-history.md` (every version held, and what is missing), `domains.md`, and `shipped/` (manuals, release notes, rules shipped with the game). |
+| [`documents/`](documents/) | Start here: `timeline.md`, `version-history.md` (every version held, and what is missing), `domains.md`, `shipped/` (manuals, release notes, rules shipped with the game) and `translations/` (English translations of the 1999 Korean manuals and readme, made by this project). |
 | [`executables/`](executables/) | Game clients, launchers, updaters, server binaries and DLLs; the installers as release assets. |
 | [`sprites/`](sprites/) | `.pak` sprite files. |
 | [`art/`](art/) | Every sheet of every pak, by version then pak: the bitmap as stored in the pak (byte for byte, as release archives) and its frame table as JSON (in git). |
@@ -34,9 +34,10 @@ shows what that version added or changed. To get a playable folder tree instead,
 | [`tools/`](tools/) | Third-party utilities the official sites offered. Listed and linked, not copied. |
 | [`derived/`](derived/) | **Made by this project, not original.** Files derived from originals held here: the decrypted 2024 Korean sprite paks. |
 
-Versions held: 2.02 "Crusade" (2001), 2.23 (2003), 3.0 "The Apocalypse" (2003), 3.1, 3.72, 3.80, 3.81 (2003-2005), a 2007
-test-server client, USA 4.08 (2009) and 4.12.01 (2010), the 2002 Korean and Japanese launchers, sources 2.03, 2.19/2.20 and
-3.51, the community 3.82 bundle (version folder `3.82-bundle`), and the 2024 Korean client from helbreath.com (version folder
+Versions held: the 1999 Korean 1.2 client from the February 2000 Net Power magazine disc (version folder `korea-1.2`),
+2.02 "Crusade" (2001), 2.23 (2003), 3.0 "The Apocalypse" (2003), 3.1, 3.72, 3.80, 3.81 (2003-2005), a 2007 test-server
+client, USA 4.08 (2009) and 4.12.01 (2010), the 2002 Korean and Japanese launchers, sources 2.03, 2.19/2.20 and 3.51,
+the community 3.82 bundle (version folder `3.82-bundle`), and the 2024 Korean client from helbreath.com (version folder
 `korea-2024`; its sprite paks and sounds are encrypted as shipped). See `documents/version-history.md`.
 
 Each folder has a `README.md` (what it holds, which version, date, source URL, SHA-256) and a `MANIFEST.json`.
@@ -58,7 +59,7 @@ Every file in a folder, and every release asset belonging to it, has one record 
 | `origins` | One entry per place the file was found, with the fields below. |
 | `source` | Where it came from: official site, FilePlanet, forum, retail CD, and so on. |
 | `url` | The exact download URL. Wayback captures are given as `https://web.archive.org/web/<timestamp>id_/<original URL>`. `unknown` when not recorded. |
-| `documented` | The file's own date, and `documented_kind` says what that date is: `wayback-capture` (when the Wayback Machine saved it), `archive-entry` (newest entry date inside the archive), `installer-entry` (the date stored for the file in its installer), `host-listing` (the date the hosting site shows), `written` (this project's own documents), or `unknown`. 3.0 installer dates are decoded from an undocumented InstallShield field and say so in `notes`. |
+| `documented` | The file's own date, and `documented_kind` says what that date is: `wayback-capture` (when the Wayback Machine saved it), `archive-entry` (newest entry date inside the archive), `installer-entry` (the date stored for the file in its installer), `host-listing` (the date the hosting site shows), `written` (this project's own documents), or `unknown`. 3.0 and 1.2 installer dates are decoded from undocumented InstallShield fields and say so in `notes` (the 1.2 dates are Korean local time, not UTC). |
 | `downloaded` | The day this project downloaded it, from file-system dates and our download records. |
 | `extracted_from` | The extraction chain from the downloaded file down to this one, outermost first, or `null` when the file is the download itself. |
 | `notes` | Anything else, including what is unverified. |
@@ -74,16 +75,20 @@ distinct file has one browsable copy. A container nested inside another kept con
 retail ISO, `SPRITES.zip` inside the 4.12.01 install) is not stored a second time; its manifest row says `inside ...`
 and how 7-Zip extracts it byte-exact.
 
-To rebuild an installed game folder, use `documents/install-layouts/<version>.json` (2.02, 3.0, 4.08, 4.12.01, korea-2024). It
+To rebuild an installed game folder, use `documents/install-layouts/<version>.json` (korea-1.2, 2.02, 3.0, 4.08, 4.12.01, korea-2024). It
 lists every path the installer wrote, with size, SHA-256, and where its bytes are kept in this repo. Each origin in the
 manifests also carries `install_path`.
 
 ## Where it came from
 
 Nothing here was made by this project except the READMEs, the manifests, the three documents in `documents/`, the
-frame-table JSON files in `art/` (extracted metadata), the release archives it repacked (as-found client trees and art), and everything under `derived/` (the decrypted 2024 Korean sprite paks).
+English translations in `documents/translations/`, the install layouts and installer tables in
+`documents/install-layouts/`, the frame-table JSON files in `art/` (extracted metadata), the release archives it
+repacked (as-found client trees and art), and everything under `derived/` (the decrypted 2024 Korean sprite paks).
 The 4.08 install was unpacked with a standard-library Inno Setup reader written for this archive; every file matched the MD5
 the installer stores. The 2024 Korean NSIS installer was unpacked with 7-Zip 26.00; its zip and installer are not held.
+The 1999 Korean 1.2 InstallShield 5 setup was unpacked with unshield 1.6.2 (`-O -e CP949`); its file dates were read from the
+cabinet's file descriptors by this project (layout inferred, checked against the client's PE link time).
 `.gitattributes` turns off line-ending conversion, so every file checks out byte-for-byte as found. The downloads themselves are kept
 untouched in [Downloads-Archive](https://github.com/Original-Helbreath/Downloads-Archive); the research behind every
 date is in [2.20-Documentation](https://github.com/Original-Helbreath/2.20-Documentation) `research/`.

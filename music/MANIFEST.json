@@ -2328,6 +2328,165 @@
    ]
   },
   {
+   "path": "korea-1.2/aresden.mid",
+   "stored": "git",
+   "size": 12482,
+   "sha256": "c25df9c883b10114feb9bdcf57a9d61000151423df50faf6a0c8ad03826d9bae",
+   "what": "Music track: aresden.mid",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+   },
+   "era": {
+    "value": "pre-Crusade (1999)",
+    "confidence": "inferred",
+    "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+   },
+   "origins": [
+    {
+     "source": "archive.org item net-power-2000-02-vol1: the Korean magazine cover CD '넷파워 Net Power' February 2000 (Jeu Media)",
+     "url": "https://archive.org/download/net-power-2000-02-vol1/NetCD1.iso",
+     "downloaded": "2026-11-27",
+     "documented": "1999-06-30 07:23:04",
+     "documented_kind": "installer-entry",
+     "extracted_from": [
+      "NetCD1.iso (ISO 9660)",
+      "hel/data1.cab to data34.cab (InstallShield 5 setup on the disc; unpacked with unshield 1.6.2 -O -e CP949, never run)",
+      "music/aresden.mid"
+     ],
+     "notes": "Date read from the InstallShield 5 file descriptor (after the two sizes: attributes u32, DOS date u32, DOS time u32); the layout is inferred, and checked against Helbreath.exe, whose entry 1999-12-24 18:21:36 equals its PE link time 09:21:36 UTC in Korean time. These dates are local time (KST, UTC+9), not UTC like the installer dates of the other versions in this archive.",
+     "version": {
+      "value": "1.2",
+      "confidence": "verified",
+      "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+     },
+     "region": {
+      "value": "Korea",
+      "confidence": "verified",
+      "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+     },
+     "era": {
+      "value": "pre-Crusade (1999)",
+      "confidence": "inferred",
+      "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+     },
+     "install_path": "music/aresden.mid"
+    }
+   ]
+  },
+  {
+   "path": "korea-1.2/elvine.mid",
+   "stored": "git",
+   "size": 27748,
+   "sha256": "843ddaf238e8eab51a3f21ca0134426f1729bff1ce0b89f4f35d27070c13d6b1",
+   "what": "Music track: elvine.mid",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+   },
+   "era": {
+    "value": "pre-Crusade (1999)",
+    "confidence": "inferred",
+    "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+   },
+   "origins": [
+    {
+     "source": "archive.org item net-power-2000-02-vol1: the Korean magazine cover CD '넷파워 Net Power' February 2000 (Jeu Media)",
+     "url": "https://archive.org/download/net-power-2000-02-vol1/NetCD1.iso",
+     "downloaded": "2026-11-27",
+     "documented": "1999-07-07 00:54:56",
+     "documented_kind": "installer-entry",
+     "extracted_from": [
+      "NetCD1.iso (ISO 9660)",
+      "hel/data1.cab to data34.cab (InstallShield 5 setup on the disc; unpacked with unshield 1.6.2 -O -e CP949, never run)",
+      "music/elvine.mid"
+     ],
+     "notes": "Date read from the InstallShield 5 file descriptor (after the two sizes: attributes u32, DOS date u32, DOS time u32); the layout is inferred, and checked against Helbreath.exe, whose entry 1999-12-24 18:21:36 equals its PE link time 09:21:36 UTC in Korean time. These dates are local time (KST, UTC+9), not UTC like the installer dates of the other versions in this archive.",
+     "version": {
+      "value": "1.2",
+      "confidence": "verified",
+      "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+     },
+     "region": {
+      "value": "Korea",
+      "confidence": "verified",
+      "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+     },
+     "era": {
+      "value": "pre-Crusade (1999)",
+      "confidence": "inferred",
+      "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+     },
+     "install_path": "music/elvine.mid"
+    }
+   ]
+  },
+  {
+   "path": "korea-1.2/middleland.mid",
+   "stored": "git",
+   "size": 13944,
+   "sha256": "13fc60cf87d1dc2a467ed6c9af6a0bc7395cb661a34de716e34fba5cdd5ababe",
+   "what": "Music track: middleland.mid",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+   },
+   "era": {
+    "value": "pre-Crusade (1999)",
+    "confidence": "inferred",
+    "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+   },
+   "origins": [
+    {
+     "source": "archive.org item net-power-2000-02-vol1: the Korean magazine cover CD '넷파워 Net Power' February 2000 (Jeu Media)",
+     "url": "https://archive.org/download/net-power-2000-02-vol1/NetCD1.iso",
+     "downloaded": "2026-11-27",
+     "documented": "1999-07-09 04:44:04",
+     "documented_kind": "installer-entry",
+     "extracted_from": [
+      "NetCD1.iso (ISO 9660)",
+      "hel/data1.cab to data34.cab (InstallShield 5 setup on the disc; unpacked with unshield 1.6.2 -O -e CP949, never run)",
+      "music/middleland.mid"
+     ],
+     "notes": "Date read from the InstallShield 5 file descriptor (after the two sizes: attributes u32, DOS date u32, DOS time u32); the layout is inferred, and checked against Helbreath.exe, whose entry 1999-12-24 18:21:36 equals its PE link time 09:21:36 UTC in Korean time. These dates are local time (KST, UTC+9), not UTC like the installer dates of the other versions in this archive.",
+     "version": {
+      "value": "1.2",
+      "confidence": "verified",
+      "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+     },
+     "region": {
+      "value": "Korea",
+      "confidence": "verified",
+      "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+     },
+     "era": {
+      "value": "pre-Crusade (1999)",
+      "confidence": "inferred",
+      "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+     },
+     "install_path": "music/middleland.mid"
+    }
+   ]
+  },
+  {
    "path": "korea-2024/abaddon.wav",
    "stored": "git",
    "size": 2949374,

@@ -14,6 +14,7 @@ Every sheet of every sprite pak held, by version then pak (`<version>/<pak>/<she
 | `4.08/` | 1047 | 4,122,183 | 4.08 | USA | 2003-05-13 to 2008-12-07 | https://archivedle.download.it/ftp1/042009/56439557/helbreathusa_setup_408.exe |
 | `2001-beta/` | 148 | 1,117,058 | pre-2.02 'Helbreath Beta' (built 2001-05-08) | USA | 1999-04-14 to 2001-05-04 | unknown (supplied by the project owner) |
 | `4.12.01/` | 53 | 1,475,160 | 4.12.01 | USA | 2009-02-02 to 2009-11-26 | https://web.archive.org/web/20110711161458id_/http://www.helbreathusa.com/downloadHB/Helbreath%20USA%20Install.zip |
+| `korea-1.2/` | 1042 | 6,918,106 | 1.2 | Korea | 1999-05-26 to 1999-12-21 | https://archive.org/download/net-power-2000-02-vol1/NetCD1.iso |
 
 Per-file sizes, SHA-256, dates and extraction chains are in `MANIFEST.json`.
 

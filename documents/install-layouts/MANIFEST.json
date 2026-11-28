@@ -162,6 +162,70 @@
    ]
   },
   {
+   "path": "korea-1.2-installer-table.txt",
+   "stored": "git",
+   "size": 23423,
+   "sha256": "2c6cbd1811680d8f99a4628bbffefd1922d88ace4d4695f7b5b1f458a825b5f0",
+   "what": "File table of the 1.2 InstallShield 5 setup (disc folder hel/ and data1.cab) as read by this project",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "same as the install it describes"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "same as the install it describes"
+   },
+   "era": {
+    "value": "unknown",
+    "confidence": "unknown",
+    "basis": "not applicable"
+   },
+   "origins": [
+    {
+     "source": "this project: read from NetCD1.iso and data1.cab (2026-11-27)",
+     "url": "not downloaded",
+     "downloaded": "not downloaded",
+     "documented": "2026-11-27",
+     "documented_kind": "written",
+     "extracted_from": null
+    }
+   ]
+  },
+  {
+   "path": "korea-1.2.json",
+   "stored": "git",
+   "size": 50127,
+   "sha256": "b14c8ceddc2b9db3d02c7cb7f423e44ed1b68955449e652b854b084c18f8e3e8",
+   "what": "Install layout of 1.2: 256 paths with size, SHA-256 and where each is kept in History",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "same as the install it describes"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "same as the install it describes"
+   },
+   "era": {
+    "value": "unknown",
+    "confidence": "unknown",
+    "basis": "not applicable"
+   },
+   "origins": [
+    {
+     "source": "this project: listed from the unpacked install tree (checked file by file by SHA-256, 2026-11-27)",
+     "url": "not downloaded",
+     "downloaded": "not downloaded",
+     "documented": "2026-11-27",
+     "documented_kind": "written",
+     "extracted_from": null
+    }
+   ]
+  },
+  {
    "path": "korea-2024.json",
    "stored": "git",
    "size": 176221,

@@ -1250,6 +1250,106 @@
     }
    ],
    "notes": "Repacked by this project; verify any bitmap with its offset, length and SHA-256 in the art manifest."
+  },
+  {
+   "path": "History-art-korea-1.2.7z",
+   "stored": "release Original-Helbreath/History/history-1",
+   "size": 21470735,
+   "sha256": "bbc41f00c3396ac8cf8f918c8a5caff05051b164868baec73fa10c9421ae04f2",
+   "what": "Every sheet bitmap of the korea-1.2 paks, byte for byte as stored in each pak, as <pak>/<sheet>.bmp (1042 sheets)",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+   },
+   "era": {
+    "value": "pre-Crusade (1999)",
+    "confidence": "inferred",
+    "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+   },
+   "origins": [
+    {
+     "source": "this project: bitmaps cut from the paks under sprites/korea-1.2",
+     "url": "not downloaded",
+     "downloaded": "not downloaded",
+     "documented": "unknown",
+     "documented_kind": "unknown",
+     "extracted_from": [
+      "sprites/korea-1.2/*.pak",
+      "bitmap byte ranges listed in art/korea-1.2/MANIFEST.json"
+     ],
+     "version": {
+      "value": "1.2",
+      "confidence": "verified",
+      "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+     },
+     "region": {
+      "value": "Korea",
+      "confidence": "verified",
+      "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+     },
+     "era": {
+      "value": "pre-Crusade (1999)",
+      "confidence": "inferred",
+      "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+     }
+    }
+   ],
+   "notes": "Repacked by this project; verify any bitmap with its offset, length and SHA-256 in the art manifest."
+  },
+  {
+   "path": "NetCD1.iso",
+   "stored": "release Original-Helbreath/History/history-1",
+   "size": 678838272,
+   "sha256": "b622fbf43eac60217be4e2dacc52f864abb5c30139bd1c2c5616b98be5dc2d30",
+   "what": "Disc image of the Korean magazine cover CD '넷파워 Net Power' February 2000 (Jeu Media); its hel/ folder holds the Helbreath 1.2 InstallShield setup, the rest is unrelated magazine software",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+   },
+   "era": {
+    "value": "pre-Crusade (1999)",
+    "confidence": "inferred",
+    "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+   },
+   "origins": [
+    {
+     "source": "archive.org item net-power-2000-02-vol1: the Korean magazine cover CD '넷파워 Net Power' February 2000 (Jeu Media)",
+     "url": "https://archive.org/download/net-power-2000-02-vol1/NetCD1.iso",
+     "downloaded": "2026-11-27",
+     "documented": "2000-02-01",
+     "documented_kind": "host-listing",
+     "extracted_from": null,
+     "notes": "Date as given by the archive.org item; ISO volume created 1999-12-31 14:39:25 (local time; the disc records an offset byte of -36 (UTC-9) on every entry, which is probably a mastering error for KST (UTC+9)).",
+     "version": {
+      "value": "1.2",
+      "confidence": "verified",
+      "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+     },
+     "region": {
+      "value": "Korea",
+      "confidence": "verified",
+      "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+     },
+     "era": {
+      "value": "pre-Crusade (1999)",
+      "confidence": "inferred",
+      "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+     }
+    }
+   ],
+   "notes": "MD5 fa0b4156aae27134534e8ecf30d24db8 matched archive.org."
   }
  ]
 }

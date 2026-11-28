@@ -1,6 +1,6 @@
 # music: Music
 
-Client music tracks (`MUSIC/*.wav`), by the version they first appear in. The `korea-2024/` tracks are obfuscated as shipped (not plain RIFF WAVE; the scheme was not worked out) and are kept as found.
+Client music tracks (`MUSIC/*.wav`; the 1999 Korean 1.2 client has MIDI tracks, `music/*.mid`), by the first version this archive held them from. The `korea-2024/` tracks are obfuscated as shipped (not plain RIFF WAVE; the scheme was not worked out) and are kept as found.
 
 ## Files
 
@@ -27,6 +27,9 @@ Client music tracks (`MUSIC/*.wav`), by the version they first appear in. The `k
 | `3.82-bundle/lost5.mp3` | 3.82 community bundle (helbreath-v3.82, GitHub zip of 2020-04-26) | community private server; its LOGIN.CFG points to 51.15.15.123:12981 | 2020-04-26 (archive-entry) | 4,632,555 | `61d5357c61194285df31d42f32f456aa99e60ca859cb00b3fd0329d4512fc2a4` | git |
 | `3.82-bundle/lost6.mp3` | 3.82 community bundle (helbreath-v3.82, GitHub zip of 2020-04-26) | community private server; its LOGIN.CFG points to 51.15.15.123:12981 | 2020-04-26 (archive-entry) | 5,041,758 | `ce3cbbed07e07929e9da57bbb16c1389fae527ea65a8d4bd37298c75a119302e` | git |
 | `3.82-bundle/stadium.mp3` | 3.82 community bundle (helbreath-v3.82, GitHub zip of 2020-04-26) | community private server; its LOGIN.CFG points to 51.15.15.123:12981 | 2020-04-26 (archive-entry) | 3,620,328 | `1c7059d9e6f6d5f2224e72e861d3ee591c7a6d35002f1eae53d53ba430460031` | git |
+| `korea-1.2/aresden.mid` | 1.2 | Korea | 1999-06-30 (installer-entry) | 12,482 | `c25df9c883b10114feb9bdcf57a9d61000151423df50faf6a0c8ad03826d9bae` | git |
+| `korea-1.2/elvine.mid` | 1.2 | Korea | 1999-07-07 (installer-entry) | 27,748 | `843ddaf238e8eab51a3f21ca0134426f1729bff1ce0b89f4f35d27070c13d6b1` | git |
+| `korea-1.2/middleland.mid` | 1.2 | Korea | 1999-07-09 (installer-entry) | 13,944 | `13fc60cf87d1dc2a467ed6c9af6a0bc7395cb661a34de716e34fba5cdd5ababe` | git |
 | `korea-2024/abaddon.wav` | Korea 2024-09-27 client (no version number stated) | Korea | 2010-04-27 (installer-entry) | 2,949,374 | `93d511478dbf3492330a8bd59726c82383f6e3dc308826d3b7fb31a0738421f2` | git |
 | `korea-2024/aresden.wav` | Korea 2024-09-27 client (no version number stated) | Korea | 2010-04-27 (installer-entry) | 3,228,448 | `2e359bf37cb132873568d93682b27ef5cd6876e86e8804b34752bd262351f751` | git |
 | `korea-2024/Carol.wav` | Korea 2024-09-27 client (no version number stated) | Korea | 2010-04-27 (installer-entry) | 2,736,482 | `1fe4966123beadd64b61d3b42538d14b6866ccbf07c7d5b34a62e66adcbef9a3` | git |
