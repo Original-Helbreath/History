@@ -103,6 +103,57 @@
      }
     }
    ]
+  },
+  {
+   "path": "korea-1.2/setup.bmp",
+   "stored": "git",
+   "size": 493016,
+   "sha256": "c4d7355d86356ee7ee1f4c29b4d330f47566c156bc566f49cb0a78de40d2e226",
+   "what": "Image or palette: setup.bmp (installer splash art, 520x316)",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+   },
+   "era": {
+    "value": "pre-Crusade (1999)",
+    "confidence": "inferred",
+    "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+   },
+   "origins": [
+    {
+     "source": "archive.org item net-power-2000-02-vol1: the Korean magazine cover CD '넷파워 Net Power' February 2000 (Jeu Media)",
+     "url": "https://archive.org/download/net-power-2000-02-vol1/NetCD1.iso",
+     "downloaded": "2026-11-27",
+     "documented": "1999-12-24 19:44:14",
+     "documented_kind": "iso-entry",
+     "extracted_from": [
+      "NetCD1.iso (ISO 9660)",
+      "hel/setup.bmp"
+     ],
+     "notes": "ISO 9660 directory date, local time; the disc records an offset byte of -36 (UTC-9) on every entry, which is probably a mastering error for KST (UTC+9).",
+     "version": {
+      "value": "1.2",
+      "confidence": "verified",
+      "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+     },
+     "region": {
+      "value": "Korea",
+      "confidence": "verified",
+      "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+     },
+     "era": {
+      "value": "pre-Crusade (1999)",
+      "confidence": "inferred",
+      "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+     }
+    }
+   ]
   }
  ]
 }

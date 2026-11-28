@@ -1,0 +1,31 @@
+{
+ "note": "Extracted metadata, not an original file: the frame table of this sheet as read from the pak.",
+ "pak": "sprites/korea-1.2/item-equipW.pak",
+ "pak_sha256": "af93ec9a78dba5b34f34d51cab00c6f401414951caf0fc66a263c2f54a0c3d8f",
+ "sheet": 12,
+ "sheets_in_pak": 13,
+ "block_offset": 452918,
+ "block_length": 31866,
+ "bitmap_offset": 453050,
+ "bitmap_length": 31734,
+ "bitmap_sha256": "1cae4ec6703eda43172a268cec8facf61558ead7d140a522cb919338c919a189",
+ "bitmap_format": "Windows BMP, 117x90, 24 bpp",
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "width": 58,
+   "height": 87,
+   "pivot_x": -136,
+   "pivot_y": -151
+  },
+  {
+   "x": 64,
+   "y": 6,
+   "width": 50,
+   "height": 74,
+   "pivot_x": -134,
+   "pivot_y": -139
+  }
+ ]
+}

@@ -1697,6 +1697,59 @@
    "notes": "PE link timestamp 1992-06-19 22:22:17 UTC (set by the linker when the program was built)."
   },
   {
+   "path": "korea-1.2/Helbreath.exe",
+   "stored": "git",
+   "size": 413696,
+   "sha256": "a53f459d35208e0212381040118e201b6fa72770bdc9afa0e61989746631d1b1",
+   "what": "Program or library: Helbreath.exe",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+   },
+   "era": {
+    "value": "pre-Crusade (1999)",
+    "confidence": "inferred",
+    "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+   },
+   "origins": [
+    {
+     "source": "archive.org item net-power-2000-02-vol1: the Korean magazine cover CD '넷파워 Net Power' February 2000 (Jeu Media)",
+     "url": "https://archive.org/download/net-power-2000-02-vol1/NetCD1.iso",
+     "downloaded": "2026-11-27",
+     "documented": "1999-12-24 18:21:36",
+     "documented_kind": "installer-entry",
+     "extracted_from": [
+      "NetCD1.iso (ISO 9660)",
+      "hel/data1.cab to data34.cab (InstallShield 5 setup on the disc; unpacked with unshield 1.6.2 -O -e CP949, never run)",
+      "Helbreath.exe"
+     ],
+     "notes": "Date read from the InstallShield 5 file descriptor (after the two sizes: attributes u32, DOS date u32, DOS time u32); the layout is inferred, and checked against Helbreath.exe, whose entry 1999-12-24 18:21:36 equals its PE link time 09:21:36 UTC in Korean time. These dates are local time (KST, UTC+9), not UTC like the installer dates of the other versions in this archive.",
+     "version": {
+      "value": "1.2",
+      "confidence": "verified",
+      "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+     },
+     "region": {
+      "value": "Korea",
+      "confidence": "verified",
+      "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+     },
+     "era": {
+      "value": "pre-Crusade (1999)",
+      "confidence": "inferred",
+      "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+     },
+     "install_path": "Helbreath.exe"
+    }
+   ]
+  },
+  {
    "path": "korea-2024/CryptoDLL.dll",
    "stored": "git",
    "size": 282624,
@@ -2421,6 +2474,58 @@
     }
    ],
    "notes": "Inno Setup 5.2.3; unpacked into the type folders as version 4.08 with inno5.py (all 728 files matched the installer MD5s). MD5 8839990c498bcd9944ce486d3036eec3 matched FilePlanet."
+  },
+  {
+   "path": "korea-1.2-setup.exe",
+   "stored": "inside history-1 NetCD1.iso (hel/SETUP.EXE)",
+   "size": 49152,
+   "sha256": "3196a2ed70e01b4b7e789f84457c1e4d5dc49fec174abf9fa6d3acf95fb41df5",
+   "what": "SETUP.EXE, launcher of the Korean 1.2 InstallShield 5 setup (disc folder hel/, 47 files; see documents/install-layouts/korea-1.2-installer-table.txt)",
+   "version": {
+    "value": "1.2",
+    "confidence": "verified",
+    "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+   },
+   "region": {
+    "value": "Korea",
+    "confidence": "verified",
+    "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+   },
+   "era": {
+    "value": "pre-Crusade (1999)",
+    "confidence": "inferred",
+    "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+   },
+   "origins": [
+    {
+     "source": "archive.org item net-power-2000-02-vol1: the Korean magazine cover CD '넷파워 Net Power' February 2000 (Jeu Media)",
+     "url": "https://archive.org/download/net-power-2000-02-vol1/NetCD1.iso",
+     "downloaded": "2026-11-27",
+     "documented": "1997-01-22 17:05:32",
+     "documented_kind": "iso-entry",
+     "extracted_from": [
+      "NetCD1.iso (ISO 9660)",
+      "hel/SETUP.EXE"
+     ],
+     "notes": "ISO 9660 directory date, local time; the disc records an offset byte of -36 (UTC-9) on every entry, which is probably a mastering error for KST (UTC+9).",
+     "version": {
+      "value": "1.2",
+      "confidence": "verified",
+      "basis": "Helbreath.exe formats its title 'Helbreath V%d.%d' with 1 and 2 (push 2; push 1 at VA 0x449FD9); the Korean manual v1.2 ships with it"
+     },
+     "region": {
+      "value": "Korea",
+      "confidence": "verified",
+      "basis": "Korean magazine cover disc; Korean-language manuals and readme"
+     },
+     "era": {
+      "value": "pre-Crusade (1999)",
+      "confidence": "inferred",
+      "basis": "installer entries dated up to 1999-12-24; the Crusade expansion was announced 2001-07"
+     }
+    }
+   ],
+   "notes": "Not a separate release asset. The setup is the whole hel/ folder of NetCD1.iso (47 files: SETUP.EXE, _setup.dll, _INST32I.EX_, setup.ins, layout.bin, data1.cab to data34.cab, ...), each listed with size, SHA-256 and ISO date in documents/install-layouts/korea-1.2-installer-table.txt; 7-Zip extracts it from the disc image byte-exact."
   },
   {
    "path": "usa-2001-setup.exe",

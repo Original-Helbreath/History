@@ -5,6 +5,7 @@ One row per version, oldest first. Dates are the files' own (see `timeline.md` f
 
 | Version | Region / edition | Date | What survives | Folder | Source |
 |---|---|---|---|---|---|
+| 1.2 | Korea | built 1999-12-24 18:21:36 KST (Helbreath.exe PE date and installer entry); readme is the 1.0 patch note of 1999-10-29 | Full install (256 files: 49 new to this archive, 3 duplicated under a second name, 204 identical to files of later versions), including 10 player-body paks no later version has (`Mam` `Mar` `Mbt` `Mch` `Mlp` `Wam` `War` `Wbt` `Wch` `Wlp`), the 1999 title screen (`interface.pak` sheets 14-15), MIDI music, the Korean manuals Ver 0.96 and v1.2, and the InstallShield 5 setup inside the disc image | `korea-1.2` | archive.org net-power-2000-02-vol1: Korean magazine cover disc 넷파워 Net Power, February 2000 (Jeu Media) |
 | pre-2.02 "Helbreath Beta" | USA (redump title "Helbreath - The Crusade (USA)") | built 2001-05-08 (HelGame.exe PE date) | Full install from the 2001 USA retail disc (390 files; 324 identical to 2.02, which is a strict superset); pre-Crusade: none of the 49 Crusade-only 2.02 files | `2001-beta` | redump 65970 BIN/CUE, supplied by the project owner |
 | 2.02 "Crusade" | International (English); inferred from the installer name `_ENG` and the 2001 date | 2001-08-21 | Full retail install (439 files) and trailer | `2.02` | 2001 retail CD, archive.org |
 | 2.03 | not stated | 2001-08-31 | Game server source and build | `archives/sources/server-2.03` | SourceForge hb-online |
@@ -25,6 +26,6 @@ One row per version, oldest first. Dates are the files' own (see `timeline.md` f
 | Korea 2024-09-27 client (no version number stated) | Korea | HelGame.exe built 2024-09-27 (PE date); zip `Helbreath_setup_win10_20240927` | Full install (864 files from the NSIS installer; 780 new, 84 identical to older versions), including `oldaresden.amd` and `oldelvine.amd`; sprite paks and sounds encrypted as shipped; zip and installer not held | `korea-2024` | helbreath.com download page (exact URL not recorded) |
 
 Missing: every patch between 2.02 and 2.23 (2.03 to 2.22) and between 3.1 and 3.7, and any Japanese or
-Taiwanese full client, and any Korean client before 2024. The 2.20 client source loads 48 sprite paks that neither 2.02 nor 2.23 provides; most of
+Taiwanese full client, and any Korean client between 1.2 (1999) and 2024. The 2.20 client source loads 48 sprite paks that neither 2.02 nor 2.23 provides; most of
 them appear in 3.0 (`sprites/3.0/`): 47 of the 48, every one except `feedback.pak`. That suggests they were added
 by the missing 2.x patches (inferred).

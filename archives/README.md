@@ -38,6 +38,8 @@ Over 100 MB, or kept elsewhere; download from the link given.
 | `History-art-3.82-bundle.7z` | 3.82 community bundle (helbreath-v3.82, GitHub zip of 2020-04-26) | community private server; its LOGIN.CFG points to 51.15.15.123:12981 | unknown | 16,985,016 | `8bcac404e9b74c3fb7f4d3378c612412acc33d173eda3ecb9ad836716f365c09` | release: Original-Helbreath/History/history-1 |
 | `History-art-4.08.7z` | 4.08 | USA | unknown | 30,667,940 | `b00d042bd2491e3961890dedae03db3b3c1683228d3e8c1ad0b8a5d6fc654dee` | release: Original-Helbreath/History/history-1 |
 | `History-art-4.12.01.7z` | 4.12.01 | USA | unknown | 2,285,589 | `e40f5d2ac6137589a0dee5439e929efdb1bf7096939a8143abacc38cacd35220` | release: Original-Helbreath/History/history-1 |
+| `History-art-korea-1.2.7z` | 1.2 | Korea | unknown | 21,470,735 | `bbc41f00c3396ac8cf8f918c8a5caff05051b164868baec73fa10c9421ae04f2` | release: Original-Helbreath/History/history-1 |
+| `NetCD1.iso` | 1.2 | Korea | 2000-02-01 (host-listing) | 678,838,272 | `b622fbf43eac60217be4e2dacc52f864abb5c30139bd1c2c5616b98be5dc2d30` | release: Original-Helbreath/History/history-1 |
 
 - `helbreath-v3.82.zip`: Private-server era; kept for the two official log-server binaries.
 - `Helbreath.USA.Install.zip`: Unpacked into the type folders as version 4.12.01.
@@ -49,6 +51,8 @@ Over 100 MB, or kept elsewhere; download from the link given.
 - `History-art-3.82-bundle.7z`: Repacked by this project; verify any bitmap with its offset, length and SHA-256 in the art manifest.
 - `History-art-4.08.7z`: Repacked by this project; verify any bitmap with its offset, length and SHA-256 in the art manifest.
 - `History-art-4.12.01.7z`: Repacked by this project; verify any bitmap with its offset, length and SHA-256 in the art manifest.
+- `History-art-korea-1.2.7z`: Repacked by this project; verify any bitmap with its offset, length and SHA-256 in the art manifest.
+- `NetCD1.iso`: MD5 fa0b4156aae27134534e8ecf30d24db8 matched archive.org.
 
 ## Manifest
 

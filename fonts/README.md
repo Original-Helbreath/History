@@ -12,6 +12,7 @@ Client font files (`FONTS/`).
 | `2.02/HAN3.FNT` | 2.02 | International (English) | 1994-09-25 (installer-entry) | 11,520 | `013ea10ad9ed931aee3a81af902361bae6507d2fec12970506bb092b952a349f` | git |
 | `2.02/Hangul00.fnt` | 2.02 | International (English) | 1999-02-08 (installer-entry) | 11,520 | `2183235d32a5900412941c9ee814f62d57ff014c8327a07304cabca5580221bb` | git |
 | `2.02/Hangul01.fnt` | 2.02 | International (English) | 2000-09-15 (installer-entry) | 11,520 | `aa3f9977954ebb3985423d6e38d5cff6a7696ba415fd89fc5f04fcf8747341ab` | git |
+| `korea-1.2/hangul01.fnt` | 1.2 | Korea | 1999-03-10 (installer-entry) | 11,520 | `f0716e0b471c7522c6e6f0bb6b147a835d1e7125a99040b1527f01f66984291d` | git |
 
 ## Manifest
 

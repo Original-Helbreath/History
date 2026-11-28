@@ -1,0 +1,111 @@
+{
+ "note": "Extracted metadata, not an original file: the frame table of this sheet as read from the pak.",
+ "pak": "sprites/korea-1.2/item-equipM.pak",
+ "pak_sha256": "7fa21ccfb10cbecaa2e0236ea009c89730d4a4129d2c3b5e26d27a0c8fc57889",
+ "sheet": 1,
+ "sheets_in_pak": 13,
+ "block_offset": 59264,
+ "block_length": 188220,
+ "bitmap_offset": 59516,
+ "bitmap_length": 187968,
+ "bitmap_sha256": "441cd56e4cefcd4a85c5eaec449650baa61d8fa5f60dd4741b4e80af422c2f00",
+ "bitmap_format": "Windows BMP, 377x166, 24 bpp",
+ "frames": [
+  {
+   "x": 0,
+   "y": 0,
+   "width": 21,
+   "height": 26,
+   "pivot_x": -121,
+   "pivot_y": -126
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "width": 39,
+   "height": 48,
+   "pivot_x": -121,
+   "pivot_y": -149
+  },
+  {
+   "x": 60,
+   "y": 0,
+   "width": 55,
+   "height": 70,
+   "pivot_x": -121,
+   "pivot_y": -169
+  },
+  {
+   "x": 115,
+   "y": 0,
+   "width": 52,
+   "height": 79,
+   "pivot_x": -121,
+   "pivot_y": -175
+  },
+  {
+   "x": 167,
+   "y": 0,
+   "width": 56,
+   "height": 75,
+   "pivot_x": -123,
+   "pivot_y": -171
+  },
+  {
+   "x": 223,
+   "y": 0,
+   "width": 52,
+   "height": 72,
+   "pivot_x": -125,
+   "pivot_y": -167
+  },
+  {
+   "x": 0,
+   "y": 79,
+   "width": 60,
+   "height": 76,
+   "pivot_x": -128,
+   "pivot_y": -167
+  },
+  {
+   "x": 60,
+   "y": 79,
+   "width": 66,
+   "height": 82,
+   "pivot_x": -130,
+   "pivot_y": -172
+  },
+  {
+   "x": 126,
+   "y": 79,
+   "width": 56,
+   "height": 71,
+   "pivot_x": -125,
+   "pivot_y": -165
+  },
+  {
+   "x": 182,
+   "y": 79,
+   "width": 61,
+   "height": 77,
+   "pivot_x": -127,
+   "pivot_y": -169
+  },
+  {
+   "x": 243,
+   "y": 79,
+   "width": 66,
+   "height": 83,
+   "pivot_x": -131,
+   "pivot_y": -170
+  },
+  {
+   "x": 309,
+   "y": 79,
+   "width": 68,
+   "height": 87,
+   "pivot_x": -131,
+   "pivot_y": -175
+  }
+ ]
+}

@@ -34,6 +34,7 @@ The 2024 Korean client (`korea-2024/`) came from helbreath.com as `Helbreath_set
 | `4.08/Helgame.exe` | 4.08 | USA | 2008-12-14 (installer-entry) | 420,864 | `139f816eddd643345704bf5733c3a2d39c82b3608afe1fa7b1608bb099da0c30` | git |
 | `4.12.01/Helgame.exe` | 4.12.01 | USA | 2010-04-23 (archive-entry) | 412,672 | `d5c0a6e5f9c45b6ddb2f9f1ca7038a98458ae9a6715cf275fb1e52119e59ac34` | git |
 | `4.12.01/unins000.exe` | 4.12.01 | USA | 2008-12-31 (archive-entry) | 695,578 | `880c830bcd1e792c89bb5bf963cd42dd868b6d6031b86c613268e934931509fd` | git |
+| `korea-1.2/Helbreath.exe` | 1.2 | Korea | 1999-12-24 (installer-entry) | 413,696 | `a53f459d35208e0212381040118e201b6fa72770bdc9afa0e61989746631d1b1` | git |
 | `korea-2024/CryptoDLL.dll` | Korea 2024-09-27 client (no version number stated) | Korea | 2008-12-31 (installer-entry) | 282,624 | `42a40d3a650e156b39e266563dad9036514fb07e43d630e28709ef8cc4b2233a` | git |
 | `korea-2024/Helbreath.exe` | Korea 2024-09-27 client (no version number stated) | Korea | 2024-09-27 (installer-entry) | 1,895,832 | `a7f6bb54c34855f206fd0e054ba5c6e57d921885c1c2819572d2797ae8d3969d` | git |
 | `korea-2024/HelGame.exe` | Korea 2024-09-27 client (no version number stated) | Korea | 2024-09-27 (installer-entry) | 1,179,136 | `f0d85632a1ddb503d1abde50a2d4a5774d349d92b17570c8b29fad86c351a432` | git |
@@ -55,11 +56,13 @@ Over 100 MB, or kept elsewhere; download from the link given.
 | `Hb202full_ENG.exe` | 2.02 | International (English) | 2001-08-21 (installer-entry) | 211,830,945 | `6f5c3ecda251e85c84ad89b9c06bef24b32f01f060c53ea483762c6aaa52d9a2` | inside history-1 HelbreatH.iso (Hb202full_ENG.exe at the disc root) |
 | `hbusa_apocalypse.exe` | 3.0 'The Apocalypse' | USA | 2003-11-14 (host-listing) | 241,288,011 | `46530f11079f28234da1b64bbbcea17370542986778da809c1b55f8bdf62be15` | release: Original-Helbreath/History/history-1 |
 | `helbreathusa_setup_408.exe` | 4.08 | USA | 2009-04-30 (host-listing) | 214,673,897 | `923991c374ac25f2fac7f9e482cc61aa188421d8ebc6447e9664efa8f0ca3093` | release: Original-Helbreath/History/history-1 |
+| `korea-1.2-setup.exe` | 1.2 | Korea | 1997-01-22 (iso-entry) | 49,152 | `3196a2ed70e01b4b7e789f84457c1e4d5dc49fec174abf9fa6d3acf95fb41df5` | inside history-1 NetCD1.iso (hel/SETUP.EXE) |
 | `usa-2001-setup.exe` | pre-2.02 'Helbreath Beta' (built 2001-05-08) | USA | 2001-05-08 (iso-entry) | 157,269,112 | `2915984ce2a7bc7b9b49e73dc12e5c06daa3ba38df73f617fe87120913545a0f` | release: Original-Helbreath/History/history-1 |
 
 - `Hb202full_ENG.exe`: The installer format is Siementech's own; 7-Zip cannot open it. Not a separate release asset: 7-Zip extracts it from HelbreatH.iso byte-exact (SHA-256 checked 2026-10-27).
 - `hbusa_apocalypse.exe`: MD5 81431f5c33f98b153ad6fc43b89292b5 matched FilePlanet.
 - `helbreathusa_setup_408.exe`: Inno Setup 5.2.3; unpacked into the type folders as version 4.08 with inno5.py (all 728 files matched the installer MD5s). MD5 8839990c498bcd9944ce486d3036eec3 matched FilePlanet.
+- `korea-1.2-setup.exe`: Not a separate release asset. The setup is the whole hel/ folder of NetCD1.iso (47 files: SETUP.EXE, _setup.dll, _INST32I.EX_, setup.ins, layout.bin, data1.cab to data34.cab, ...), each listed with size, SHA-256 and ISO date in documents/install-layouts/korea-1.2-installer-table.txt; 7-Zip extracts it from the disc image byte-exact.
 
 ## Manifest
 
