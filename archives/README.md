@@ -1,6 +1,6 @@
 # archives: Original archives, kept whole
 
-The zip and rar files exactly as downloaded: the official patches (whose contents are also unpacked into the type folders), the historical source drops and the 3.51 server files. Source drops stay archived because their value is the tree as it leaked. Large originals are release assets.
+The zip and rar files exactly as downloaded: the official patches (whose contents are also unpacked into the type folders), the historical source drops and the 3.51 server files. `promo/` keeps the containers of the promo art as downloaded: the Korean wallpaper zips and the official 2001 screensaver `saver.scr` (a Windows program, not an archive), whose images are in the top-level `promo/` folder. Source drops stay archived because their value is the tree as it leaked. Large originals are release assets.
 
 ## Files
 
@@ -13,6 +13,22 @@ The zip and rar files exactly as downloaded: the official patches (whose content
 | `patches/3.81/hbusa_update_3.72_to_3.81.zip` | 3.81 | USA | 2006-07-07 (wayback-capture) | 509,676 | `58354188e3d7a659dfb580c39444b0a195003762909365fd239ea385f13e9977` | git |
 | `patches/test-server-2007/HelGame.zip` | unknown | USA test server | 2007-07-01 (wayback-capture) | 388,985 | `4e2a4066c5259ef30eef70b00c163bdfee2d198ab43552a10fcfaf6967aec7e5` | git |
 | `patches/update-080105/hbusa_update_080105.zip` | 3.81 or later | USA | 2006-01-29 (wayback-capture) | 426,166 | `479c4024c632b7cd2e43e6b73dbc6b41d1e1a42f3c807bfe93f55b2f09cd89ff` | git |
+| `promo/screensaver-2001/saver.scr` | unknown | International (English) | 2003-08-10 (wayback-capture) | 2,183,168 | `2c89377122e7d778ba5fc1292145b7baa41081780dc1535f7299acd3f6a934e0` | git |
+| `promo/wallpapers/Apocalypse_poster00(1024x768).zip` | unknown | Korea | 2006-12-09 (wayback-capture) | 364,821 | `322bce11dbecf32cc618f469705f860d6a195ac40794e1b2819610cc7e724e43` | git |
+| `promo/wallpapers/Apocalypse_poster00(1280x1024).zip` | unknown | Korea | 2006-12-12 (wayback-capture) | 553,926 | `6b6e3932a6b8f53fb14c3ade6392b32892b4791ab55e6b30a2160a7d4b642a19` | git |
+| `promo/wallpapers/Apocalypse_poster00(800x600).zip` | unknown | Korea | 2006-12-14 (wayback-capture) | 243,621 | `d33e9abbc8e37a015e877a7df49a8a330db3f6914780e85419f3e73299565e36` | git |
+| `promo/wallpapers/Apocalypse_poster01(1024x768).zip` | unknown | Korea | 2006-12-11 (wayback-capture) | 314,234 | `0106bbc713386298c70d7fd83251eecb98b6cfed061d91b86913d52684a32c5a` | git |
+| `promo/wallpapers/Apocalypse_poster01(1280x1024).zip` | unknown | Korea | 2006-12-12 (wayback-capture) | 476,328 | `f48e4bfec9c302d4db6a403312a75d9492bf9ac5fe909e9218672595bf40d1b9` | git |
+| `promo/wallpapers/Apocalypse_poster01(800x600).zip` | unknown | Korea | 2006-12-12 (wayback-capture) | 209,849 | `63100f4ee19678620a540300dea68185146aac4cba1c1c9271c6d0bfb7cdbcbd` | git |
+| `promo/wallpapers/Apocalypse_poster02(1024x768).zip` | unknown | Korea | 2006-12-12 (wayback-capture) | 328,896 | `612ab8a15fbf34243c270cc92ef6ceb29c9ce79aaf398759c24d60f16ae1a8da` | git |
+| `promo/wallpapers/Apocalypse_poster02(1280x1024).zip` | unknown | Korea | 2006-12-13 (wayback-capture) | 496,996 | `efa107e613b72938cb842e8bc4028a6428a21680ea823db00c22de7d75773850` | git |
+| `promo/wallpapers/Apocalypse_poster02(800x600).zip` | unknown | Korea | 2006-12-12 (wayback-capture) | 218,547 | `6e2598b6f908cc4b4076b312b5f256f140e24233e1f42fa1777719277c314ab7` | git |
+| `promo/wallpapers/Apocalypse_poster03(1024x768).zip` | unknown | Korea | 2006-12-17 (wayback-capture) | 356,057 | `71353d8e0f85bc457554c3d4df8181d138936fbf0279a3806e9669756eab0c6d` | git |
+| `promo/wallpapers/Apocalypse_poster03(1280x1024).zip` | unknown | Korea | 2006-12-15 (wayback-capture) | 538,887 | `69c2b8d594228e3facefa407750abc6427c7a24ed647a10587992f95c4bc7795` | git |
+| `promo/wallpapers/Apocalypse_poster03(800x600).zip` | unknown | Korea | 2006-12-15 (wayback-capture) | 242,574 | `51f7ae571fe907910b8af7c26e974ce4bbb65995613c6389060a9d5c75d59a81` | git |
+| `promo/wallpapers/gpwallpaper(1024x768).zip` | unknown | Korea | 2006-12-10 (wayback-capture) | 453,914 | `4688cf1f553a0758b85e5042fe236aa6400e42b15b30d0f1553935a0cb7c4066` | git |
+| `promo/wallpapers/gpwallpaper(1280x1024).zip` | unknown | Korea | 2006-12-12 (wayback-capture) | 617,414 | `c03785bf7692b4763e0ef1ff267d8608eed78133116d595a429e506dc9c286b5` | git |
+| `promo/wallpapers/gpwallpaper(800x600).zip` | unknown | Korea | 2006-12-13 (wayback-capture) | 317,038 | `1b8de470aa327aeecb51d1a25736bece70104b35a592efb52e8f8ac3595e123c` | git |
 | `server-files/3.51/351configsandsqldump.rar` | 3.51 | China | 2005-01-07 (archive-entry) | 25,843 | `23e2ff1e627e242e30dccdeca67a1f6e9fa480636c5710488bdbd2d8b3865f9e` | git |
 | `server-files/3.51/351SqlFiles.zip` | 3.51 | China | 2005-07-06 (archive-entry) | 1,023,666 | `73d60c74ee680d316c514431e7980dd95b6520224c8255ea4f69d4587e18615a` | git |
 | `sources/client-2.20/ClientSources.zip` | 2.20 | all regions (chosen at build time: Korea, USA, International; 2.19 for Taiwan/China) | 2015-02-15 (archive-entry) | 1,371,216 | `f84ded9c7ab453db06959c0c29467d001fdc66cde2b2f37b3717758788f70362` | git |
