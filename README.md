@@ -27,10 +27,11 @@ shows what that version added or changed. To get a playable folder tree instead,
 | [`maps/`](maps/), [`sounds/`](sounds/), [`music/`](music/), [`fonts/`](fonts/) | Client game data. |
 | [`configs/`](configs/) | `CONTENTS/` game text and tables, `LOGIN.CFG` server addresses, other text. |
 | [`images/`](images/) | Installer artwork and palettes. |
+| [`promo/`](promo/) | Official website and promo art: wallpapers, concept art, CD and print scans, logos, guides, item art, screenshots and more from the Korean, International, USA, Taiwanese and Chinese sites (Wayback Machine), and the bitmaps of the 2001 screensaver. The wallpaper zips and the screensaver are kept whole in `archives/promo/`. |
 | [`video/`](video/) | The 2001 Crusade trailer (release asset). |
 | [`other/`](other/) | Anything else a client shipped (uninstaller data, updater list, SourceSafe files). |
-| [`archives/`](archives/) | Original archives kept whole: official patches, historical source drops (2.03, 2.20, 3.51), 3.51 server files; disc image, as-found client trees and art archives (release assets). |
-| [`community/`](community/) | **Not official.** Private-server community material: modern drops (2022 HBX client, rewrites, a web shop) and the community 3.82 bundle's server files and sources. |
+| [`archives/`](archives/) | Original archives kept whole: official patches, historical source drops (2.03, 2.20, 3.51), 3.51 server files, the promo wallpaper zips and the 2001 screensaver; disc image, as-found client trees and art archives (release assets). |
+| [`community/`](community/) | **Not official.** Private-server community material: modern drops (2022 HBX client, rewrites, a web shop) and the community 3.82 bundle's server files and sources. Also a 2002 Winamp skin of unconfirmed origin. |
 | [`tools/`](tools/) | Third-party utilities the official sites offered. Listed and linked, not copied. |
 | [`derived/`](derived/) | **Made by this project, not original.** Files derived from originals held here: the decrypted 2024 Korean sprite paks. |
 
@@ -59,7 +60,7 @@ Every file in a folder, and every release asset belonging to it, has one record 
 | `origins` | One entry per place the file was found, with the fields below. |
 | `source` | Where it came from: official site, FilePlanet, forum, retail CD, and so on. |
 | `url` | The exact download URL. Wayback captures are given as `https://web.archive.org/web/<timestamp>id_/<original URL>`. `unknown` when not recorded. |
-| `documented` | The file's own date, and `documented_kind` says what that date is: `wayback-capture` (when the Wayback Machine saved it), `archive-entry` (newest entry date inside the archive), `installer-entry` (the date stored for the file in its installer), `host-listing` (the date the hosting site shows), `written` (this project's own documents), or `unknown`. 3.0 and 1.2 installer dates are decoded from undocumented InstallShield fields and say so in `notes` (the 1.2 dates are Korean local time, not UTC). |
+| `documented` | The file's own date, and `documented_kind` says what that date is: `wayback-capture` (when the Wayback Machine saved it), `archive-entry` (newest entry date inside the archive), `installer-entry` (the date stored for the file in its installer), `host-listing` (the date the hosting site shows), `pe-link-time` (the link time in a PE file's header: the container's own build date), `written` (this project's own documents), or `unknown`. 3.0 and 1.2 installer dates are decoded from undocumented InstallShield fields and say so in `notes` (the 1.2 dates are Korean local time, not UTC). |
 | `downloaded` | The day this project downloaded it, from file-system dates and our download records. |
 | `extracted_from` | The extraction chain from the downloaded file down to this one, outermost first, or `null` when the file is the download itself. |
 | `notes` | Anything else, including what is unverified. |
@@ -89,6 +90,9 @@ The 4.08 install was unpacked with a standard-library Inno Setup reader written 
 the installer stores. The 2024 Korean NSIS installer was unpacked with 7-Zip 26.00; its zip and installer are not held.
 The 1999 Korean 1.2 InstallShield 5 setup was unpacked with unshield 1.6.2 (`-O -e CP949`); its file dates were read from the
 cabinet's file descriptors by this project (layout inferred, checked against the client's PE link time).
+The bitmaps of the 2001 screensaver in `promo/` were extracted from `saver.scr` with 7-Zip 26.06, which adds the 14-byte
+BMP file header the bitmap resources lack; two promo files whose web names contain `?` were renamed for Windows (their
+original names are in the manifest notes).
 `.gitattributes` turns off line-ending conversion, so every file checks out byte-for-byte as found. The downloads themselves are kept
 untouched in [Downloads-Archive](https://github.com/Original-Helbreath/Downloads-Archive); the research behind every
 date is in [2.20-Documentation](https://github.com/Original-Helbreath/2.20-Documentation) `research/`.

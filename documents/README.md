@@ -6,7 +6,7 @@
 
 | File | Version | Region | Date | Size (bytes) | SHA-256 | Stored |
 |---|---|---|---|---|---|---|
-| `domains.md` | all | all | 2026-11-27 (written) | 1,464 | `8c2f8d8ec9501a1a2f01bc28d66a64e449ab1b6224f759154f195772ebaeb7f7` | git |
+| `domains.md` | all | all | 2026-11-28 (written) | 2,343 | `5197fbe37aebc511e834e4f94f733d96aeab3eec53b0bff35a835c0db9d13778` | git |
 | `timeline.md` | all | all | 2026-11-27 (written) | 6,670 | `e310dc42b9d1e7ebfd214021d1e3baad2033e095d0f8a536110c41e40c82516c` | git |
 | `version-history.md` | all | all | 2026-11-27 (written) | 4,458 | `994d00e5839d0b3b39b0422d32a98f69fc6da47c64111c5113b3a118bb9ce1d5` | git |
 | `install-layouts/2.02.json` | 2.02 | International (English) | 2026-10-27 (written) | 86,578 | `cc2b039592f000e62e25d178ca00dcdbb7aea2b9eb94e60e025b3b659ef05899` | git |
